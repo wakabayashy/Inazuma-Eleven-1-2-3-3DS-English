@@ -34,3 +34,11 @@ The English source localizations are the official translations of the individual
 ## Disclaimer
 
 This is an unofficial fan localization port and is not affiliated with or endorsed by the original developers or publishers. No original game files, cartridge dumps or copyrighted assets are distributed. Please use your own legally obtained copy.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English title screen and compilation menu - work in progress](screenshots/05_Inazuma_Eleven_123.png)
+
+*English title screen and compilation menu - work in progress*
