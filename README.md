@@ -2,16 +2,16 @@
 
 > **Status: Official English localization port and adaptation in progress — early development.**
 
-A project to port the **existing official English localization** to **Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu**, the Japanese Nintendo 3DS compilation.
+A project to port the **official English translations of the individually released Inazuma Eleven games** to **Inazuma Eleven 1・2・3!! Endō Mamoru Densetsu**, the Japanese Nintendo 3DS compilation.
 
-**This is specifically a port of the official English translation, not a new translation from Japanese and not an AI-assisted retranslation.** The work focuses on transferring and adapting the officially localized content to the 3DS compilation's resources and technical format.
+**This is specifically a port of the official English localizations from the individual European and North American releases, as applicable to each game.** I am reusing the official English text from the separately released games and adapting it to the Japanese compilation, rather than producing a new translation from Japanese. The work focuses on resource adaptation and technical integration.
 
 Initial in-game logo/title-screen work is already visible. Adaptation, editing and technical integration are ongoing.
 
 ## Current Status
 
 - **Platform:** Nintendo 3DS (Japanese compilation)
-- **Source text:** Existing official English localization
+- **Source text:** Official English translations from the separate Western releases (Europe / North America, as applicable)
 - **Project type:** Localization port and adaptation
 - **Current work:** Resource adaptation, editing and technical integration
 - **Beta testing:** Not started
@@ -29,7 +29,7 @@ The project is at an early stage. Further progress will be shared as the officia
 
 **Project, porting, adaptation and integration:** wakabayashy
 
-The English source localization is the existing official release. This project adapts that material to the Japanese 3DS compilation.
+The English source localizations are the official translations of the individual games. This project adapts those existing translations to the Japanese 3DS compilation.
 
 ## Disclaimer
 
